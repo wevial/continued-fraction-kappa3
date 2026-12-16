@@ -1,0 +1,30 @@
+m = E ln a  = [0.9878490568338107896692547271470729543262 +/- 7.48e-43]
+kappa2_iid  = [1.409431097076929109157168651561147719481 +/- 3.04e-41]
+  [0 s]
+Bres = [76.0960 +/- 1.22e-5], S = [2.8834357 +/- 3.35e-8], S1 = [1.0829948 +/- 5.71e-9]  [3 s]
+v~ solved, degree 79  [5 s]
+nu(v~) = [2.274722364e-49 +/- 2.23e-59],  nu(L1 v~) = [-0.08985047718206860659584958698457683196561 +/- 4.55e-42]  [7 s]
+residual evaluated at 300 points  [13 s]
+||rho||_X <= [5.0914e-30 +/- 2.88e-35]   (interpolant part [5.09e-30 +/- 1.43e-33], Lemma 2.9 part [1.71e-39 +/- 7.54e-43], crude sup [5.565 +/- 1.49e-4])
+|nu(L1(v~0 - v1))| <= [4.196e-28 +/- 7.42e-33]
+ENCLOSURE: kappa2 in [1.22973014271279189596546948 +/- 3.25e-27]
+  radius [8.392e-28 +/- 1.49e-32]
+  contains cumulants_mp.out value: True
+  control: contains that value + 10 radii (must be False): False
+time 13 s
+
+== PREC=1100
+m = E ln a  = [0.9878490568338107896692547271470729543262 +/- 7.48e-43]
+kappa2_iid  = [1.409431097076929109157168651561147719481 +/- 3.04e-41]
+  [0 s]
+Bres = [76.0960 +/- 1.22e-5], S = [2.8834357 +/- 3.35e-8], S1 = [1.0829948 +/- 5.71e-9]  [7 s]
+v~ solved, degree 119  [17 s]
+nu(v~) = [1.574239963e-72 +/- 2.08e-82],  nu(L1 v~) = [-0.08985047718206860659584958698457683196561 +/- 4.55e-42]  [23 s]
+residual evaluated at 400 points  [50 s]
+||rho||_X <= [7.0047e-45 +/- 4.70e-50]   (interpolant part [7.00e-45 +/- 4.66e-48], Lemma 2.9 part [7.16e-53 +/- 2.27e-56], crude sup [5.565 +/- 1.49e-4])
+|nu(L1(v~0 - v1))| <= [5.773e-43 +/- 3.57e-47]
+ENCLOSURE: kappa2 in [1.22973014271279189596546947759199405554974 +/- 1.70e-42]
+  radius [1.155e-42 +/- 4.72e-46]
+  contains cumulants_mp.out value: True
+  control: contains that value + 10 radii (must be False): False
+time 50 s

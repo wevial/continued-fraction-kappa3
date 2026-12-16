@@ -1,0 +1,9 @@
+(A) R=2.15, r=1.58: VERIFIED: n <= 13 by 20000 arcs each (max |w|+|w-2| <= [2.19763 +/- 3.14e-7]), n > 13 by 2+2|w| <= [2.17105 +/- 6.69e-7]; limit r+1/r = [2.21291 +/- 1.40e-6]
+(A) control R=2.15, r=1.54 (below the sampled optimum 1.5525): fails as it should: fails at n=1, arc 8040: |w|+|w-2| in [2.19 +/- 2.21e-3] vs [2.1894 +/- 4.94e-5]
+(B) R=2.15, |Re t| <= 0: leftmost point [-0.307558 +/- 1.40e-7], S_R <= [2.88344 +/- 4.34e-6]
+(B) R=2.15, |Re t| <= 0.1: leftmost point [-0.307558 +/- 1.40e-7], S_R <= [3.00368 +/- 3.54e-6]
+    Lemma 2.9 x S_R: ||L - P_n L|| on H^inf(E_r) <= [5.38e-5 +/- 5.40e-10]  (n = 40)
+    Lemma 2.9 x S_R: ||L - P_n L|| on H^inf(E_r) <= [5.14e-11 +/- 4.11e-14]  (n = 85)
+    Lemma 2.9 x S_R: ||L - P_n L|| on H^inf(E_r) <= [1.03e-19 +/- 4.73e-22]  (n = 150)
+    Lemma 2.9 x S_R: ||L - P_n L|| on H^inf(E_r) <= [4.33e-33 +/- 2.02e-36]  (n = 250)
+time 1 s

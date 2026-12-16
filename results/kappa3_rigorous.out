@@ -1,0 +1,44 @@
+m = E ln a   = [0.9878490568338107896692547271470729543262 +/- 7.48e-43]
+E ln^2 a     = [2.385276856164378648767184753401561047286 +/- 3.67e-40]
+E ln^3 a     = [7.825946692284712483763076869662883269823 +/- 1.14e-41]
+kappa3_iid   = [2.685042839795838403937743387696321982677 +/- 4.63e-40]  [0 s]
+Bres = [76.0960 +/- 1.22e-5], S = [2.8834357 +/- 3.35e-8], S1 = [1.0829948 +/- 5.71e-9], S2 = [2.1585098 +/- 2.06e-8]  [3 s]
+setup done  [7 s]
+step 1: nu(v~) = [2.2747e-49 +/- 2.24e-54], ||rho1|| <= [5.0914e-30 +/- 2.88e-35] (interp [5.09e-30 +/- 1.43e-33], L2.9 [1.71e-39 +/- 7.54e-43]), eps1 = [3.8744e-28 +/- 2.71e-33]  [15 s]
+  kappa2 = [1.22973014271279189596546948 +/- 3.25e-27]
+step 2 solved  [17 s]
+step 2: nu(w~) = [4.3827e-49 +/- 4.58e-54], ||rho2|| <= [9.8173e-30 +/- 1.68e-35] (interp [9.82e-30 +/- 2.72e-33], L2.9 [1.93e-39 +/- 2.89e-42]), eps2 = [1.1335e-25 +/- 2.85e-30]  [28 s]
+  lambda2 = [1.102787950900120717787742790 +/- 7.04e-28]
+  lambda3 = [1.113970778001881669341302 +/- 5.20e-25]
+ENCLOSURE: kappa3 in [2.07547307036466179912819 +/- 2.41e-24]
+  radius [7.416e-25 +/- 4.09e-29], midpoint [2.0754730703646617991281883382282308107155168618591 +/- 1.67e-50]
+  kappa3/kappa3_iid in [0.772975775136039828361704 +/- 2.97e-25]
+  kappa2 contains cumulants_mp.out value: True
+  kappa3 contains cumulants_mp.out value: True  (meaningful only while radius > 1e-45)
+  control: contains that value + 10 radii (must be False): False
+time 28 s
+== PREC=1100, 120 400
+m = E ln a   = [0.9878490568338107896692547271470729543262 +/- 7.48e-43]
+E ln^2 a     = [2.385276856164378648767184753401561047286 +/- 3.67e-40]
+E ln^3 a     = [7.825946692284712483763076869662883269823 +/- 1.14e-41]
+kappa3_iid   = [2.685042839795838403937743387696321982677 +/- 4.63e-40]  [0 s]
+Bres = [76.0960 +/- 1.22e-5], S = [2.8834357 +/- 3.35e-8], S1 = [1.0829948 +/- 5.71e-9], S2 = [2.1585098 +/- 2.06e-8]  [7 s]
+setup done  [28 s]
+step 1: nu(v~) = [1.5742e-72 +/- 4.00e-77], ||rho1|| <= [7.0047e-45 +/- 4.70e-50] (interp [7.00e-45 +/- 4.66e-48], L2.9 [7.16e-53 +/- 2.27e-56]), eps1 = [5.3303e-43 +/- 4.01e-48]  [57 s]
+  kappa2 = [1.22973014271279189596546947759199405554974 +/- 1.70e-42]
+step 2 solved  [63 s]
+step 2: nu(w~) = [3.3967e-72 +/- 4.68e-77], ||rho2|| <= [1.5121e-44 +/- 3.18e-49] (interp [1.51e-44 +/- 2.07e-47], L2.9 [8.07e-53 +/- 1.92e-56]), eps2 = [1.5607e-40 +/- 6.98e-46]  [101 s]
+  lambda2 = [1.102787950900120717787742789716203691677569 +/- 6.92e-43]
+  lambda3 = [1.113970778001881669341301603903425661649 +/- 6.58e-40]
+ENCLOSURE: kappa3 in [2.07547307036466179912818833822823081072 +/- 5.51e-39]
+  radius [1.021e-39 +/- 1.57e-44], midpoint [2.0754730703646617991281883382282308107155168622652 +/- 9.67e-51]
+  kappa3/kappa3_iid in [0.772975775136039828361703979314870741524 +/- 3.85e-40]
+  kappa2 contains cumulants_mp.out value: True
+  kappa3 contains cumulants_mp.out value: True  (meaningful only while radius > 1e-45)
+  control: contains that value + 10 radii (must be False): False
+time 101 s
+== CONTROL=noC2h1, 80 300 (must exclude the reference value)
+ENCLOSURE: kappa3 in [2.87172172927515172926078 +/- 2.26e-24]
+  kappa2 contains cumulants_mp.out value: True
+  kappa3 contains cumulants_mp.out value: False  (meaningful only while radius > 1e-45)
+  control: contains that value + 10 radii (must be False): False
