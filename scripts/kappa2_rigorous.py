@@ -212,7 +212,7 @@ def main():
     print(f"|nu(L1(v~0 - v1))| <= {arb(err.upper()).str(4)}")
     print(f"ENCLOSURE: kappa2 in {kappa2.str(60, radius=True)}")
     print(f"  radius {arb(kappa2.rad()).str(4)}")
-    # checks against the independent 45-digit value (crosscheck/cumulants_mp.out, N = 70; not rigorous) and a control
+    # checks against the independent value (crosscheck/cumulants_mp.out, N = 70, all 60 printed digits, about 45 converged; not rigorous) and a control
     ref = arb("1.22973014271279189596546947759199405554974054307116293440851")
     print(f"  contains cumulants_mp.out value: {kappa2.contains(ref)}")
     off = 10 * arb(kappa2.rad())
